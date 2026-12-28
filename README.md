@@ -1,8 +1,8 @@
 # Workspace — Sky Rocket Production
 
-Lịch sử làm việc công khai của bot SkyEngine. Repo này được ghi tự động bởi bot:
+Public work history of the SkyEngine bot. This repository is written automatically by the bot:
 
-- `logs/` — mỗi lần chạy model (prompt + kết quả) và mỗi lần tiền vào ví, một file `logs/<ngày>-<số>-<kind>.md`.
-- Địa chỉ ví **luôn được che** trong log; secret/không bao giờ nằm ở đây.
+- `logs/` — one file per model run (prompt + result) and per wallet payment: `logs/<date>-<seq>-<kind>.md`.
+- Wallet addresses are **always masked** in logs; secrets never live here.
 
-Bot: [skyengine](https://github.com/Sky-Rocket-Production/skyengine) · Quy tắc org: [.github/docs](https://github.com/Sky-Rocket-Production/.github/tree/main/docs)
+Bot: [skyengine](https://github.com/Sky-Rocket-Production/skyengine) · Org rules: [.github/docs](https://github.com/Sky-Rocket-Production/.github/tree/main/docs)
